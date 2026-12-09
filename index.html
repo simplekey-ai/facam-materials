@@ -284,6 +284,11 @@ details[open] summary{margin-bottom:8px}
       <button role="tab" id="t-p8hook" aria-controls="p8hook"><span class="no">08-02-02</span>관문 훅 만들기 칠 글</button>
       <button role="tab" id="t-p8rev" aria-controls="p8rev"><span class="no">08-03-01</span>검토 비서 칠 글</button>
       <button role="tab" id="t-p7rules" aria-controls="p7rules"><span class="no">07-02-02</span>채널 규칙 세 줄</button>
+      <button role="tab" id="t-p9pack" aria-controls="p9pack"><span class="no">09-01-03</span>설치 팩</button>
+      <button role="tab" id="t-p9tg" aria-controls="p9tg"><span class="no">09-01-04</span>텔레그램 연결 명령</button>
+      <button role="tab" id="t-p9handoff" aria-controls="p9handoff"><span class="no">09-02-02</span>인계 스킬</button>
+      <button role="tab" id="t-p9rules" aria-controls="p9rules"><span class="no">09-03-01</span>판단 기준 다섯 줄</button>
+      <button role="tab" id="t-regain" aria-controls="regain"><span class="no">09-03-02</span>되찾은 시간</button>
       <button role="tab" id="t-prep" aria-controls="prep"><span class="no">시작 전</span>사전 준비물 목록</button>
     </nav>
     <p class="saved" id="saved" aria-live="polite">적는 대로 자동 저장돼요</p>
@@ -1041,6 +1046,212 @@ details[open] summary{margin-bottom:8px}
   </section>
 
   <!-- ============ 준비물 ============ -->
+  <section class="panel" role="tabpanel" id="p9pack" aria-labelledby="t-p9pack" hidden>
+    <div class="panel-head"><h2>설치 팩</h2><p class="sub">맥용 한 장, 윈도우용 한 장이에요. 내 컴퓨터 쪽 한 장만 보고 한 줄씩 「그대로 복사」해 붙여 넣어요.</p></div>
+    <h3 style="margin:24px 0 8px">맥용 설치 팩</h3>
+    <div class="card">
+      <div class="card-head"><h3>맥용 설치 팩: 터미널에 한 줄씩 붙여 넣고 엔터 · 1</h3></div>
+      <pre id="p9pack_1" style="white-space:pre-wrap;margin:0;font:inherit">curl -fsSL https://claude.ai/install.sh | bash</pre>
+      <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('p9pack_1').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>맥용 설치 팩: 터미널에 한 줄씩 붙여 넣고 엔터 · 2</h3></div>
+      <pre id="p9pack_2" style="white-space:pre-wrap;margin:0;font:inherit">curl -fsSL https://bun.com/install | bash</pre>
+      <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('p9pack_2').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>확인: 설치가 끝나면 터미널을 닫고 새 창을 열어 한 줄씩 · 1</h3></div>
+      <pre id="p9pack_3" style="white-space:pre-wrap;margin:0;font:inherit">claude --version</pre>
+      <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('p9pack_3').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>확인: 설치가 끝나면 터미널을 닫고 새 창을 열어 한 줄씩 · 2</h3></div>
+      <pre id="p9pack_4" style="white-space:pre-wrap;margin:0;font:inherit">bun --version</pre>
+      <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('p9pack_4').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>막힐 때: 오류 화면을 캡처해서 클로드 앱 비서 대화에 붙이고, 이 한 줄을 보내요</h3></div>
+      <pre id="p9pack_5" style="white-space:pre-wrap;margin:0;font:inherit">이 오류 화면 보고 설치 마저 해 줘</pre>
+      <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('p9pack_5').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>음성도 쓰려면: 터미널에 한 줄씩 붙여 넣고 엔터 (Homebrew가 이미 있으면 첫 줄은 안 해요. Homebrew를 새로 설치했으면 터미널을 닫고 새 창을 열고 둘째 줄부터 해요) · 1</h3></div>
+      <pre id="p9pack_6" style="white-space:pre-wrap;margin:0;font:inherit">/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"</pre>
+      <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('p9pack_6').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>음성도 쓰려면: 터미널에 한 줄씩 붙여 넣고 엔터 (Homebrew가 이미 있으면 첫 줄은 안 해요. Homebrew를 새로 설치했으면 터미널을 닫고 새 창을 열고 둘째 줄부터 해요) · 2</h3></div>
+      <pre id="p9pack_7" style="white-space:pre-wrap;margin:0;font:inherit">brew install whisper.cpp ffmpeg</pre>
+      <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('p9pack_7').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>음성도 쓰려면: 터미널에 한 줄씩 붙여 넣고 엔터 (Homebrew가 이미 있으면 첫 줄은 안 해요. Homebrew를 새로 설치했으면 터미널을 닫고 새 창을 열고 둘째 줄부터 해요) · 3</h3></div>
+      <pre id="p9pack_8" style="white-space:pre-wrap;margin:0;font:inherit">curl -L -o ~/ggml-medium.bin https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-medium.bin</pre>
+      <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('p9pack_8').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>음성도 쓰려면, 이어서: 클로드 앱 비서 대화에 보내는 한 줄 ([ ] 안은 모델 파일 위치예요. 위 줄 그대로 받았으면 대괄호만 지우고, 다른 곳에 받았으면 그 위치를 넣어요)</h3></div>
+      <pre id="p9pack_9" style="white-space:pre-wrap;margin:0;font:inherit">텔레그램으로 음성 메시지가 오면 ffmpeg로 wav로 바꾼 뒤 whisper-cli -m [~/ggml-medium.bin] -l ko 로 글로 바꿔 읽고, 그 글대로 일한 다음 답해 줘.</pre>
+      <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('p9pack_9').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
+    </div>
+    <h3 style="margin:24px 0 8px">윈도우용 설치 팩</h3>
+    <div class="card">
+      <div class="card-head"><h3>윈도우용 설치 팩: PowerShell에 한 줄씩 붙여 넣고 엔터 (관리자 권한은 필요 없어요) · 1</h3></div>
+      <pre id="p9pack_10" style="white-space:pre-wrap;margin:0;font:inherit">irm https://claude.ai/install.ps1 | iex</pre>
+      <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('p9pack_10').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>윈도우용 설치 팩: PowerShell에 한 줄씩 붙여 넣고 엔터 (관리자 권한은 필요 없어요) · 2</h3></div>
+      <pre id="p9pack_11" style="white-space:pre-wrap;margin:0;font:inherit">powershell -c "irm bun.sh/install.ps1|iex"</pre>
+      <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('p9pack_11').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>확인: 설치가 끝나면 PowerShell을 닫고 새 창을 열어 한 줄씩 · 1</h3></div>
+      <pre id="p9pack_12" style="white-space:pre-wrap;margin:0;font:inherit">claude --version</pre>
+      <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('p9pack_12').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>확인: 설치가 끝나면 PowerShell을 닫고 새 창을 열어 한 줄씩 · 2</h3></div>
+      <pre id="p9pack_13" style="white-space:pre-wrap;margin:0;font:inherit">bun --version</pre>
+      <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('p9pack_13').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>막힐 때: 오류 화면을 캡처해서 클로드 앱 비서 대화에 붙이고, 이 한 줄을 보내요</h3></div>
+      <pre id="p9pack_14" style="white-space:pre-wrap;margin:0;font:inherit">이 오류 화면 보고 설치 마저 해 줘</pre>
+      <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('p9pack_14').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
+    </div>
+  </section>
+  <section class="panel" role="tabpanel" id="p9tg" aria-labelledby="t-p9tg" hidden>
+    <div class="panel-head"><h2>텔레그램 연결 명령</h2><p class="sub">클립에서 붙여 넣는 글을 순서대로 모았어요. 「그대로 복사」를 눌러 붙여 넣어요. [ ] 안은 내 것으로 바꿔요.</p></div>
+    <div class="card">
+      <div class="card-head"><h3>(3-1) 텔레그램 BotFather 대화에 치고 보내기</h3></div>
+      <pre id="p9tg_1" style="white-space:pre-wrap;margin:0;font:inherit">/newbot</pre>
+      <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('p9tg_1').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>(4-2) 터미널 claude 입력창에 치고 Enter</h3></div>
+      <pre id="p9tg_2" style="white-space:pre-wrap;margin:0;font:inherit">/plugin install telegram@claude-plugins-official</pre>
+      <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('p9tg_2').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>(4-4) 같은 입력창에 치고 Enter</h3></div>
+      <pre id="p9tg_3" style="white-space:pre-wrap;margin:0;font:inherit">/telegram:configure [여기에 내 봇 토큰]</pre>
+      <p class="sub" style="margin:8px 0">대괄호 자리 전체를 BotFather가 준 내 봇 토큰으로 바꿔요. 토큰은 남에게 보이지 않게 해요.</p>
+      <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('p9tg_3').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>(5-1) claude를 닫은 뒤 터미널에 치고 Enter · 이 창은 열어 둬요</h3></div>
+      <pre id="p9tg_4" style="white-space:pre-wrap;margin:0;font:inherit">claude --channels plugin:telegram@claude-plugins-official --remote-control "비서실장"</pre>
+      <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('p9tg_4').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>(5-4) 원격이 끊겼을 때 그 터미널 창 입력 칸에 치고 Enter</h3></div>
+      <pre id="p9tg_5" style="white-space:pre-wrap;margin:0;font:inherit">/remote-control</pre>
+      <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('p9tg_5').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>(6-3) 터미널 claude 입력창에 치고 Enter</h3></div>
+      <pre id="p9tg_6" style="white-space:pre-wrap;margin:0;font:inherit">/telegram:access pair [6자리 코드]</pre>
+      <p class="sub" style="margin:8px 0">봇에게 아무 말이나 보내면 오는 6자리 코드로 대괄호 자리를 바꿔요.</p>
+      <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('p9tg_6').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>(6-4) 같은 입력창에 치고 Enter · 내 폰만 쓰게 잠그기</h3></div>
+      <pre id="p9tg_7" style="white-space:pre-wrap;margin:0;font:inherit">/telegram:access policy allowlist</pre>
+      <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('p9tg_7').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>(7-1) 폰 텔레그램 봇 대화에 치고 보내기</h3></div>
+      <pre id="p9tg_8" style="white-space:pre-wrap;margin:0;font:inherit">오늘 내 캘린더 일정 정리해서 여기로 보고해 줘</pre>
+      <p class="sub" style="margin:8px 0">내 일에 맞게 고쳐 써도 돼요.</p>
+      <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('p9tg_8').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
+    </div>
+  </section>
+  <section class="panel" role="tabpanel" id="p9handoff" aria-labelledby="t-p9handoff" hidden>
+    <div class="panel-head"><h2>인계 스킬</h2><p class="sub">지시서 한 장과 인계 스킬 초안이 한 덩어리예요. 그대로 복사해 비서실장 창에 붙여 넣고 보내요.</p></div>
+    <div class="card">
+      <pre id="p9handoff_t" style="white-space:pre-wrap;margin:0;font:inherit">진행 배경: 너는 텔레그램으로 24시간 일하는 내 비서실장이야. 긴 일은 대화가 압축되거나 새 대화로 넘어가면서 앞 내용이 줄어들어.
+성공적인 결과: 내 컴퓨터 모든 프로젝트에서 쓰는 개인 스킬 자리(~/.claude/skills/handoff/SKILL.md)에 인계 스킬 한 장, 그리고 이 폴더 CLAUDE.md 맨 끝에 아래 한 줄. 스킬은 「인계 써 줘」「인계 읽고 이어서 해」로 불리고, 칸 아홉 · 인계 폴더 한 곳 · 끝에 저장 위치 안내가 들어가야 해.
+「긴 일은 한 단계가 끝날 때마다 인계 폴더의 그 업무 메모를 인계 스킬의 칸대로 고쳐 쓴다. 새 대화에서는 인계 폴더의 가장 최근 메모를 먼저 읽고 세 줄로 되짚는다.」
+업무 프로세스: 1 참고 자료의 스킬 초안대로 스킬 파일 만들기 2 CLAUDE.md 맨 끝에 위 한 줄 더하기 3 만든 두 파일의 위치 알려 주기
+참고 자료: 이 글 아래에 붙여 넣은 인계 스킬 초안 한 장 · 내가 05편에서 만든 인계 폴더 [인계]
+데드라인: [지금]
+이해 안 가는 건 질문해.
+
+---
+name: handoff
+description: 긴 일을 새 대화로 이어 가려고 「인계 써 줘」「인계 메모 남겨」「이어서 해」「인계 읽고 이어서 해」라고 할 때 쓴다. 쓰기 모드는 지금 일을 인계 폴더의 파일 한 장으로 남기고, 이어받기 모드는 그 파일을 읽고 이어서 한다.
+argument-hint: [업무 이름, 또는 다음 대화에서 할 일]
+---
+
+모드부터 정한다. 「이어서 해」「읽고 이어서」가 들어 있으면 이어받기, 그 밖에는 쓰기다.
+
+### 쓰기
+1. 업무 이름은 인자를 쓰고, 없으면 이 일의 이름을 짧게 정해 한 줄로 알린다.
+2. 저장 자리는 이 폴더의 `인계/업무 이름.md`다. 폴더가 없으면 만든다. 같은 이름이 있으면 지우지 말고 맨 위를 고쳐 쓰고 옛 내용은 「지난 기록」 아래로 내린다.
+3. 파일·폴더 상태는 기억이 아니라 지금 열어 본 것만 「확인함」, 못 본 것은 「확인 못 함」이라고 적는다. 모르는 것을 지어내지 않는다.
+4. 칸은 이 순서로, 한 화면(40줄 안팎)에 쓴다.
+   - 목표: 대표님이 처음 시킨 말 그대로 한 줄
+   - 끝 기준: 어떻게 되면 끝인가
+   - 한 일: 끝난 것만, 줄마다 증거(파일 경로, 열어서 본 것)
+   - 정한 것과 이유: 줄마다 「무엇, 왜」
+   - 대표님이 계속 강조한 것, 하지 말라고 한 것: 말한 그대로
+   - 해 봤는데 안 된 것: 한 줄 원인
+   - 남은 일: 순서대로, 맨 위가 이어받자마자 할 한 가지
+   - 열 파일: 경로만. 이미 다른 문서에 있는 내용은 복사하지 말고 그 문서를 가리킨다
+   - 확인 못 한 것, 대표님께 물을 것
+5. 비밀번호·키·계좌·개인정보는 적지 않는다. 있으면 「있음, 어디에 있음」만 적는다.
+6. 끝에 저장한 파일의 전체 경로를 한 줄로 알리고 「새 대화에서 『인계/업무 이름.md 읽고 이어서 해』라고 하세요」라고 안내한다. /clear와 /compact는 스킬이 못 하니 직접 하지 않는다.
+
+### 이어받기
+1. 인계 폴더에서 이름이 맞는 파일을 연다. 이름이 없으면 가장 최근 파일을 열고, 후보가 둘 이상이면 번호를 붙여 되묻는다.
+2. 「한 일」 중 지금 확인할 수 있는 것(파일이 있나)을 다시 본다. 메모와 다르면 「메모엔 X, 지금은 Y」라고 알린다.
+3. 세 줄로 되짚는다: 목표 / 지금까지 / 처음 할 일. 「확인 못 한 것」과 「물을 것」이 있으면 먼저 묻는다.
+4. 막힘이 없으면 「남은 일」 맨 위부터 시작하고, 한 단계가 끝날 때마다 같은 파일의 「한 일」「남은 일」을 고쳐 쓴다.</pre>
+      <p class="hint">대괄호 [ ] 안만 내 것으로 바꿔요.</p>
+      <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('p9handoff_t').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
+    </div>
+  </section>
+
+  <section class="panel" role="tabpanel" id="p9rules" aria-labelledby="t-p9rules" hidden>
+    <div class="panel-head"><h2>판단 기준 다섯 줄</h2><p class="sub">그대로 복사해 비서실장 지침 맨 아래에 붙여 넣어요.</p></div>
+    <div class="card">
+      <pre id="p9rules_t" style="white-space:pre-wrap;margin:0;font:inherit">### 판단 기준
+- 작은 일·확인은 직접 한다
+- 운영 일([발주·문의·세금계산서·매출])은 앱의 운영 비서 대화에, 마케팅 일([콘텐츠·광고·SNS])은 마케팅 비서 대화에 SendMessage로 넘기고 결과를 받아 보고한다
+- 넘겼으면 보고 맨 첫 줄에 「○○ 비서에게 넘겼어요」라고 쓴다
+- 보고는 한국어로 한다
+- 운영·마케팅 둘에 걸친 일은 둘 다 넘기고 결과를 합쳐 보고한다</pre>
+      <p class="hint">대괄호 [ ] 안만 내 회사에 맞게 바꿔요. 대화 이름 글자(운영 비서 · 마케팅 비서)는 그대로 두고, 「○○ 비서에게 넘겼어요」의 ○○는 비서실장이 채우는 자리예요.</p>
+      <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('p9rules_t').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
+    </div>
+  </section>
+
+  <section class="panel" role="tabpanel" id="regain" aria-labelledby="t-regain" hidden>
+    <div class="panel-head">
+      <h2>되찾은 시간</h2>
+      <p class="sub">01-02-02에서 적은 「내 업무 자동화 우선순위 TOP3 표」를 그대로 불러와요. 맡긴 뒤 한 번에 걸리는 시간만 넣으면 한 달·하루에 되찾은 시간이 바로 계산돼요.</p>
+    </div>
+    <div class="card">
+      <p class="hint">내 표는 이 인터넷 창(같은 기기 · 같은 브라우저)에 저장된 것만 불러와요. 표가 비어 보이면 「내 표 불러오기」를 누르거나, 01-02-02 탭에서 표를 적은 창으로 다시 열어 주세요.</p>
+      <div class="btns"><button class="btn alt small" type="button" id="rgLoad">내 표 불러오기</button><span class="done" id="rgLoaded" hidden>불러왔어요</span></div>
+      <p class="hint" id="rgEmpty" hidden>01-02-02 탭 「3 내 표 적기」가 아직 비어 있어요. 거기서 하는 일을 적으면 여기에 그대로 나와요.</p>
+      <div class="tbl"><table class="grid" id="rgGrid"></table></div>
+      <p class="hint">맡기니 소요시간은 숫자로 넣어요(0.5 = 30분, 0.25 = 15분). 한 달 되찾은 시간 = (원래 소요시간 − 맡기니 소요시간) × 한 달 횟수, 하루 = 한 달 ÷ 일하는 날 22일.</p>
+      <p class="lbl">결과</p>
+      <div class="big" id="rgBig"></div>
+      <div class="btns"><button class="btn" type="button" data-copy="regain">로드맵 지시서 복사</button><span class="done" data-done="regain" hidden>복사했어요</span></div>
+      <p class="hint">복사한 글을 비서실장에게 그대로 붙여 넣으면 석 달 로드맵 한 장을 만들어 줘요.</p>
+    </div>
+    <div class="card">
+      <p class="lbl">다른 기기·다른 브라우저로 내 표 옮기기</p>
+      <p class="hint">적은 내용은 이 인터넷 창에만 저장돼요. 다른 컴퓨터나 브라우저에서도 쓰려면 ① 여기서 「옮기기 글 복사」 → ② 그 기기에서 자료실을 열고 이 칸에 붙여 넣은 뒤 「붙여 넣은 표 불러오기」를 눌러요.</p>
+      <div class="btns"><button class="btn alt small" type="button" id="rgExport">옮기기 글 복사</button><span class="done" id="rgExported" hidden>복사했어요</span></div>
+      <textarea id="rgImportTxt" rows="3" style="width:100%;margin-top:8px" aria-label="옮기기 글 붙여 넣기" placeholder="다른 기기에서 복사한 옮기기 글을 여기에 붙여 넣어요"></textarea>
+      <div class="btns"><button class="btn alt small" type="button" id="rgImport">붙여 넣은 표 불러오기</button><span class="done" id="rgImported" hidden></span></div>
+    </div>
+  </section>
+
   <section class="panel" role="tabpanel" id="prep" aria-labelledby="t-prep" hidden>
     <div class="panel-head"><h2>사전 준비물 목록</h2><p class="sub">이 강의 때문에 꼭 마련해야 하는 것만 모았어요.</p></div>
     <div class="card">
@@ -2928,6 +3139,7 @@ details[open] summary{margin-bottom:8px}
     tabs.forEach(function(t){var on=t.getAttribute("aria-controls")===id;t.setAttribute("aria-selected",on);t.tabIndex=on?0:-1;$(t.getAttribute("aria-controls")).hidden=!on;
       if(on){var bar=t.parentNode;bar.scrollLeft+=t.getBoundingClientRect().left-bar.getBoundingClientRect().left-16;}});
     if(id==="sheet")renderSheet();
+    if(id==="regain")renderRegain();
   }
   tabs.forEach(function(t){t.addEventListener("click",function(){var id=t.getAttribute("aria-controls");openTab(id);try{history.replaceState(null,"","#"+id);}catch(e){}window.scrollTo(0,0);});});
   document.querySelector(".tabs").addEventListener("keydown",function(e){
@@ -3004,6 +3216,51 @@ details[open] summary{margin-bottom:8px}
   $("grid").addEventListener("input",onG);$("grid").addEventListener("change",onG);
   $("gAdd").addEventListener("click",function(){S.t3.push(blank(1,4)[0]);save();renderMine();});
   $("grid").addEventListener("click",function(e){var b=e.target.closest("[data-del]");if(!b)return;S.t3.splice(+b.dataset.del,1);if(!S.t3.length)S.t3=blank(1,4);save();renderMine();});
+  /* ---------- 09-03-02 되찾은 시간: 01-02-02 내 표(S.t3)를 그대로 불러와 맡기니 소요시간만 받음 ---------- */
+  var HANDS=["그대로 맡김","확인만","아직 내가"];
+  function rgRows(){return S.t3.map(function(r,i){return {r:r,i:i};}).filter(function(x){return x.r[1];});}
+  function rgKey(r){return String(r[1]);}
+  function rgGet(r){if(!S.rg)S.rg={};return S.rg[rgKey(r)]||{a:"",h:""};}
+  function rgSaved(r){var h=parseFloat(r[2]),a=parseFloat(rgGet(r).a);if(isNaN(h)||isNaN(a))return 0;return Math.round(Math.max(0,h-a)*mult(r[0])*10)/10;}
+  function rgTotals(){var m=rgRows().reduce(function(s,x){return s+rgSaved(x.r);},0);return {m:m,d:m/22};}
+  function rgBig(){var t=rgTotals();
+    $("rgBig").innerHTML='<div class="bn hl"><span>한 달에 되찾은 시간</span><b>'+fmt(t.m)+'<small>시간</small></b></div>'
+      +'<div class="bn"><span>하루에 되찾은 시간 (22일 기준)</span><b>'+fmt(t.d)+'<small>시간</small></b></div>';}
+  function renderRegain(){
+    if(!$("rgGrid"))return;
+    var rows=rgRows();$("rgEmpty").hidden=rows.length>0;
+    $("rgGrid").innerHTML='<thead><tr><th>하는 일</th><th>주기</th><th>원래 소요시간<br>(시간)</th><th>맡기니 소요시간<br>(시간)</th><th>한 달 되찾은 시간</th><th>손 떼도 되나</th></tr></thead><tbody>'
+      +rows.map(function(x){var g=rgGet(x.r),s=rgSaved(x.r);
+        return '<tr><td>'+esc(x.r[1])+'</td><td>'+esc(x.r[0]||"")+'</td><td class="num">'+esc(x.r[2]||"")+'</td>'
+          +'<td class="num"><input type="number" inputmode="decimal" step="0.05" min="0" max="200" aria-label="맡기니 소요시간" data-rg="a" data-i="'+x.i+'" value="'+esc(g.a)+'"></td>'
+          +'<td class="num out" id="rgs'+x.i+'">'+(s?fmt(s)+'시간':'')+'</td>'
+          +'<td><select aria-label="손 떼도 되나" data-rg="h" data-i="'+x.i+'"><option value="">고르기</option>'+HANDS.map(function(h){return '<option'+(g.h===h?' selected':'')+'>'+h+'</option>';}).join("")+'</select></td></tr>';}).join("")+'</tbody>';
+    rgBig();}
+  function onRg(e){var f=e.target.dataset.rg;if(!f)return;var r=S.t3[+e.target.dataset.i];if(!r)return;
+    if(!S.rg)S.rg={};var g=S.rg[rgKey(r)]||{a:"",h:""};g[f]=e.target.value;S.rg[rgKey(r)]=g;save();
+    var s=rgSaved(r);$("rgs"+e.target.dataset.i).textContent=s?fmt(s)+'시간':'';rgBig();}
+  if($("rgGrid")){   /* 오픈일 잠금이 09편 탭을 지운 수강생 화면에선 이 칸들이 없어요(없으면 건너뜀, 12/10 05:2x 탭 전환 멈춤 고침) */
+  $("rgGrid").addEventListener("input",onRg);$("rgGrid").addEventListener("change",onRg);
+  $("rgLoad").addEventListener("click",function(){
+    try{var raw=localStorage.getItem(KEY);if(raw){var o=JSON.parse(raw);if(o.t3)S.t3=o.t3;if(o.rg)S.rg=o.rg;}}catch(e){}
+    renderRegain();var d=$("rgLoaded");d.hidden=false;setTimeout(function(){d.hidden=true;},1800);});
+  $("rgExport").addEventListener("click",function(){
+    var text="[자료실 내 표 옮기기]"+JSON.stringify({t3:S.t3,rg:S.rg||{}}),d=$("rgExported");
+    var ok=function(){d.hidden=false;setTimeout(function(){d.hidden=true;},1800);};
+    try{navigator.clipboard.writeText(text).then(ok,function(){fallback(text);ok();});}catch(e){fallback(text);ok();}});
+  $("rgImport").addEventListener("click",function(){var d=$("rgImported"),v=$("rgImportTxt").value.trim(),o=null;
+    try{if(v.indexOf("[자료실 내 표 옮기기]")===0)o=JSON.parse(v.slice("[자료실 내 표 옮기기]".length));}catch(e){o=null;}
+    if(!o||!Array.isArray(o.t3)){d.textContent="옮기기 글이 아니에요. 「옮기기 글 복사」로 복사한 글 전체를 붙여 넣어 주세요";d.hidden=false;return;}
+    S.t3=o.t3;S.rg=o.rg||{};save();renderMine();renderRegain();$("rgImportTxt").value="";
+    d.textContent="불러왔어요";d.hidden=false;setTimeout(function(){d.hidden=true;},2500);});
+  }
+  function regainDoc(){var t=rgTotals(),L=["[석 달 로드맵 지시서]","","진행 배경: 나는 AI 비서 강의로 비서실을 만들었고, 강의 처음에 반복 업무 표(TOP3 표)를 적었어. 이제 맡긴 뒤 줄어든 시간을 보고 다음 석 달을 정하고 싶어.",
+      "성공적인 결과: 한 장짜리 석 달 로드맵을 이 폴더에 「석달_로드맵.md」 파일로 저장하고 경로를 알려 줘. ① 지금 되찾은 시간(아래 표의 한 달·하루 값 그대로, 반올림·올림 X) ② 다음에 맡길 일 ③ 되찾은 시간에 할 일 셋 ④ 맨 끝 문장은 이 꼴 그대로: 「석 달 뒤 나는 하루 ○시간을 비서한테 맡기고 그 시간에 ○○」. 여기 ○시간은 석 달 뒤 목표라서 나에게 물어서 채워",
+      "업무 프로세스: 1. 아래 표에서 되찾은 시간 합계를 읽는다 2. 「아직 내가」 줄과 아직 안 맡긴 일 중 한 달 시간이 큰 순으로 다음에 맡길 일을 고른다 3. 되찾은 시간에 할 일과 석 달 뒤 하루 목표 시간은 나에게 물어서 채운다",
+      "참고 자료: 아래 표","데드라인: 지금","이해 안 가는 건 질문해","","[되찾은 시간 표]","한 달에 되찾은 시간: "+fmt(t.m)+"시간 · 하루: "+fmt(t.d)+"시간 (일하는 날 22일 기준)"];
+    rgRows().forEach(function(x){var g=rgGet(x.r),s=rgSaved(x.r);
+      L.push(x.r[1]+" | "+(x.r[0]||"")+" | 원래 "+(x.r[2]||"?")+"시간 | 맡기니 "+(g.a||"아직 안 맡김")+(g.a?"시간":"")+" | 한 달 되찾은 시간 "+fmt(s)+"시간 | 원래 한 달 "+fmt(month(x.r))+"시간 | 손 떼도 되나: "+(g.h||"안 고름"));});
+    return L.join("\n");}
   function stars(){return ranked(S.t3).map(function(x,k){return "TOP"+(k+1)+" "+x.r[1];}).join(" · ");}
 
   /* ---------- 한 줄 카드 ---------- */
@@ -3065,6 +3322,7 @@ details[open] summary{margin-bottom:8px}
   function fallback(text){var t=document.createElement("textarea");t.value=text;document.body.appendChild(t);t.select();try{document.execCommand("copy");}catch(e){}t.remove();}
   function copyText(kind){
     if(kind==="check")return checkDoc();
+    if(kind==="regain")return regainDoc();
     if(kind==="card")return "[한 줄 카드]\n맡기다 접은 일: "+(S.card.job||"")+"\n그때 무슨 일: "+(S.card.what||"")+"\n어디서 멈췄나: "+(S.card.stop||"")+"\n다음엔: "+(S.card.next||"")+"\n"+cardLine();
     if(kind==="top3"){var L=["[내 업무 자동화 우선순위 TOP3 표]","TOP3: "+(stars()||"아직 없음"),""];S.t3.forEach(function(r){if(r[1])L.push((r[0]||"")+" | "+r[1]+" | 소요시간 "+(r[2]||"")+"시간 | "+(r[3]||"")+" | 총 소요시간(월) "+fmt(month(r))+"시간");});return L.join("\n");}
     renderSheet();
