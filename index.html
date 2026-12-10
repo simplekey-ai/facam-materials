@@ -1060,6 +1060,11 @@ details[open] summary{margin-bottom:8px}
       <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('p9pack_2').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
     </div>
     <div class="card">
+      <div class="card-head"><h3>맥용 설치 팩: 터미널에 한 줄씩 붙여 넣고 엔터 · 3 (셋째 줄은 설치 화면 끝에 경로를 넣으라는 안내가 나올 때)</h3></div>
+      <pre id="p9pack_2b" style="white-space:pre-wrap;margin:0;font:inherit">echo 'export PATH="$HOME/.local/bin:$HOME/.bun/bin:$PATH"' &gt;&gt; ~/.zshrc &amp;&amp; source ~/.zshrc</pre>
+      <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('p9pack_2b').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
+    </div>
+    <div class="card">
       <div class="card-head"><h3>확인: 설치가 끝나면 터미널을 닫고 새 창을 열어 한 줄씩 · 1</h3></div>
       <pre id="p9pack_3" style="white-space:pre-wrap;margin:0;font:inherit">claude --version</pre>
       <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('p9pack_3').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
