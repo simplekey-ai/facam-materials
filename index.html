@@ -288,7 +288,7 @@ details[open] summary{margin-bottom:8px}
       <button role="tab" id="t-p9tg" aria-controls="p9tg"><span class="no">09-01-04</span>텔레그램 연결 명령</button>
       <button role="tab" id="t-p9handoff" aria-controls="p9handoff"><span class="no">09-02-02</span>인계 스킬</button>
       <button role="tab" id="t-p9rules" aria-controls="p9rules"><span class="no">09-03-01</span>판단 기준 다섯 줄</button>
-      <button role="tab" id="t-regain" aria-controls="regain"><span class="no">09-03-02</span>되찾은 시간</button>
+      <button role="tab" id="t-regain" aria-controls="regain"><span class="no">09-03-03</span>되찾은 시간</button>
       <button role="tab" id="t-prep" aria-controls="prep"><span class="no">시작 전</span>사전 준비물 목록</button>
     </nav>
     <p class="saved" id="saved" aria-live="polite">적는 대로 자동 저장돼요</p>
@@ -3221,7 +3221,7 @@ argument-hint: [업무 이름, 또는 다음 대화에서 할 일]
   $("grid").addEventListener("input",onG);$("grid").addEventListener("change",onG);
   $("gAdd").addEventListener("click",function(){S.t3.push(blank(1,4)[0]);save();renderMine();});
   $("grid").addEventListener("click",function(e){var b=e.target.closest("[data-del]");if(!b)return;S.t3.splice(+b.dataset.del,1);if(!S.t3.length)S.t3=blank(1,4);save();renderMine();});
-  /* ---------- 09-03-02 되찾은 시간: 01-02-02 내 표(S.t3)를 그대로 불러와 맡기니 소요시간만 받음 ---------- */
+  /* ---------- 09-03-03 되찾은 시간: 01-02-02 내 표(S.t3)를 그대로 불러와 맡기니 소요시간만 받음 ---------- */
   var HANDS=["그대로 맡김","확인만","아직 내가"];
   function rgRows(){return S.t3.map(function(r,i){return {r:r,i:i};}).filter(function(x){return x.r[1];});}
   function rgKey(r){return String(r[1]);}
