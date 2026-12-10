@@ -288,6 +288,7 @@ details[open] summary{margin-bottom:8px}
       <button role="tab" id="t-p9tg" aria-controls="p9tg"><span class="no">09-01-04</span>텔레그램 연결 명령</button>
       <button role="tab" id="t-p9handoff" aria-controls="p9handoff"><span class="no">09-02-02</span>인계 스킬</button>
       <button role="tab" id="t-p9rules" aria-controls="p9rules"><span class="no">09-03-01</span>판단 기준 다섯 줄</button>
+      <button role="tab" id="t-p9budget" aria-controls="p9budget"><span class="no">09-03-02</span>아껴 쓰기 다섯 줄</button>
       <button role="tab" id="t-regain" aria-controls="regain"><span class="no">09-03-03</span>되찾은 시간</button>
       <button role="tab" id="t-prep" aria-controls="prep"><span class="no">시작 전</span>사전 준비물 목록</button>
     </nav>
@@ -1229,6 +1230,20 @@ argument-hint: [업무 이름, 또는 다음 대화에서 할 일]
 - 운영·마케팅 둘에 걸친 일은 둘 다 넘기고 결과를 합쳐 보고한다</pre>
       <p class="hint">대괄호 [ ] 안만 내 회사에 맞게 바꿔요. 대화 이름 글자(운영 비서 · 마케팅 비서)는 그대로 두고, 「○○ 비서에게 넘겼어요」의 ○○는 비서실장이 채우는 자리예요.</p>
       <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('p9rules_t').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
+    </div>
+  </section>
+
+  <section class="panel" role="tabpanel" id="p9budget" aria-labelledby="t-p9budget" hidden>
+    <div class="panel-head"><h2>아껴 쓰기 다섯 줄</h2><p class="sub">그대로 복사해 비서실장 창에 붙여 넣고 보내요.</p></div>
+    <div class="card">
+      <pre id="p9budget_t" style="white-space:pre-wrap;margin:0;font:inherit">[01.비서실장] 폴더의 CLAUDE.md 맨 아래에 아래 다섯 줄을 넣어 줘.
+일 시작 전에 비서실장만 claude -p "/usage"로 한 번 사용량을 확인해.
+작업자는 확인하지 않아.
+작업자는 소넷, 마지막 검수는 페이블 작업자.
+기준([70%])이 넘으면 일은 미루지 않고, 마지막 검수도 소넷 작업자로 낮추고 나에게 한 줄 보고해.
+보고와 중간 안내는 모두 한국어로 해.</pre>
+      <p class="hint">대괄호 [ ] 안만 내 것으로 바꿔요.</p>
+      <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('p9budget_t').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
     </div>
   </section>
 
