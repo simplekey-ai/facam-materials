@@ -290,6 +290,7 @@ details[open] summary{margin-bottom:8px}
       <button role="tab" id="t-p9rules" aria-controls="p9rules"><span class="no">09-03-01</span>판단 기준 다섯 줄</button>
       <button role="tab" id="t-p9budget" aria-controls="p9budget"><span class="no">09-03-02</span>아껴 쓰기 다섯 줄</button>
       <button role="tab" id="t-regain" aria-controls="regain"><span class="no">09-03-03</span>되찾은 시간</button>
+      <button role="tab" id="t-sp1coun" aria-controls="sp1coun"><span class="no">특별-01-01</span>대가 자문위원 칠 말</button>
       <button role="tab" id="t-prep" aria-controls="prep"><span class="no">시작 전</span>사전 준비물 목록</button>
     </nav>
     <p class="saved" id="saved" aria-live="polite">적는 대로 자동 저장돼요</p>
@@ -1271,6 +1272,93 @@ argument-hint: [업무 이름, 또는 다음 대화에서 할 일]
       <div class="btns"><button class="btn alt small" type="button" id="rgImport">붙여 넣은 표 불러오기</button><span class="done" id="rgImported" hidden></span></div>
     </div>
   </section>
+
+  <section class="panel" role="tabpanel" id="sp1coun" aria-labelledby="t-sp1coun" hidden>
+    <div class="panel-head"><h2>대가 자문위원 칠 말</h2><p class="sub">강의 순서대로 하나씩 「그대로 복사」해 비서 창에 붙여 넣어요. 대괄호 [ ] 안만 내 것으로 바꿔요.</p></div>
+    <div class="card">
+      <div class="card-head"><h3>1. 칠 말 (5-3)</h3></div>
+      <pre id="sp1coun_1" style="white-space:pre-wrap;margin:0;font:inherit">99.메모리 안에 `대가/풀결 자문/` 폴더를 만들고 00 색인.md, 원칙·판단·사례·말투·안내·기억·자문 기록·_원자료·_시험 하위 폴더를 만들어 줘. 그리고 AI 비서실 안에 `04.대가 자문위원` 폴더를 만들어 줘.</pre>
+      <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('sp1coun_1').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>2. 칠 말 (5-8)</h3></div>
+      <pre id="sp1coun_2" style="white-space:pre-wrap;margin:0;font:inherit">99.메모리 폴더 안을 직접 열어 보고, 04.대가 자문위원/.claude/settings.local.json 파일을 만들어 줘. 넣을 것: 99.메모리/대가/풀결 자문 을 추가 폴더로, AI 비서실 CLAUDE.md 와 내 개인 전역 지침(홈 폴더의 .claude/CLAUDE.md)이 안 섞이게 claudeMdExcludes, 풀결 자문 안의 _원자료·_시험 읽기 금지, 99.메모리 안의 노트 중 MEMORY.md 와 풀결 회사 기억.md 와 대가 폴더 말고는 파일마다 읽기 금지 줄, 01.비서실장/풀결 회사 소개서.md·99.메모리/MEMORY.md·풀결 회사 기억.md 읽기 허용. 경로는 절대경로로.</pre>
+      <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('sp1coun_2').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>3. 칠 말 (6-3)</h3></div>
+      <pre id="sp1coun_3" style="white-space:pre-wrap;margin:0;font:inherit">나는 비건 선크림 브랜드 풀결 대표야. 가격·오퍼, 손님 모으기, 직원, 시간 관리 중에서 내가 혼자 정하기 제일 어려운 판단이 뭔지 골라 줘. 영역마다 판단 빈도·돈에 미치는 영향·혼자 정하기 어려움을 1~5점으로 매겨 표로 보여 주고 1위를 알려 줘.</pre>
+      <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('sp1coun_3').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>4. 칠 말 (8-5)</h3></div>
+      <pre id="sp1coun_4" style="white-space:pre-wrap;margin:0;font:inherit">아래는 유튜브 '스크립트 표시'에서 복사한 자막이야. 제목은 [영상 제목], 올린 날은 [올린 날], 링크는 [영상 링크] 야. 99.메모리/대가/풀결 자문/_원자료/자막/ 에 맨 위에 제목·날짜·링크 머리를 붙여 한 파일로 저장해 줘. 파일 이름은 '대가 자막 01'처럼 지어 줘. 글은 고치거나 줄이지 마.
+[복사한 자막]</pre>
+      <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('sp1coun_4').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>5. 칠 말 (8-5 · 글)</h3></div>
+      <pre id="sp1coun_5" style="white-space:pre-wrap;margin:0;font:inherit">아래는 스레드에 올라온 글이야. 링크는 [글 링크], 날짜는 [올린 날]이야. 같은 꼴로 _원자료/글/ 에 저장해 줘. 글은 고치지 마.
+[복사한 글]</pre>
+      <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('sp1coun_5').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>6. 칠 말 (9-2)</h3></div>
+      <pre id="sp1coun_6" style="white-space:pre-wrap;margin:0;font:inherit">이 영역(가격·제안 설계)에서 풀결 대표가 실제로 물을 새 질문 10개(숫자 든 것 6개 이상)와 자료 밖 질문 3개를 99.메모리/대가/풀결 자문/_시험/질문.md 에 지금 적어 줘. 자막은 아직 읽지 말고 질문부터 고정해.</pre>
+      <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('sp1coun_6').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>7. 칠 말 (9-5 · 말투)</h3></div>
+      <pre id="sp1coun_7" style="white-space:pre-wrap;margin:0;font:inherit">프로그램 실행 없이 파일 쓰기만으로 해 줘. 자막 3개에서 질문과 대가의 실제 답 12개를 원문 그대로 골라 말투 폴더 안에 질답 모음 가격과 제안.md 한 파일로 써 줘. 영상 ID를 붙이고 요약하거나 고치지 마. 쓴 뒤 grep으로 원문에 그대로 있는지 대조해서 일치 개수를 알려 줘.</pre>
+      <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('sp1coun_7').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>8. 칠 말 (9-5 · 원칙)</h3></div>
+      <pre id="sp1coun_8" style="white-space:pre-wrap;margin:0;font:inherit">프로그램 실행 없이, 같은 세 자막에서 대가의 판단 기준을 한 카드에 하나씩 8개 뽑아 원칙 폴더 안에 가격과 제안 원칙.md 로 써 줘. 카드마다 언제 쓰나, 처방, 조건과 예외, 근거(영상 ID), 원문 15단어 이하 인용을 적어. 쓴 뒤 인용이 자막에 그대로 있는지 grep 으로 대조해서 일치 개수를 알려 줘.</pre>
+      <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('sp1coun_8').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>9. 칠 말 (9-5 · 판단)</h3></div>
+      <pre id="sp1coun_9" style="white-space:pre-wrap;margin:0;font:inherit">프로그램 실행 없이, 대가가 무엇을 먼저 보고 무엇을 거절하는지를 판단 폴더에 판단 기준.md 로, 말투는 어휘·문장·어조를 평가 없이 원문 인용과 함께 말투 폴더에 말투 카드.md 로 정리해 줘. 인용이 자막 원문에 있는지 grep 으로 대조해서 일치 N/N 으로 알려 줘.</pre>
+      <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('sp1coun_9').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>10. 칠 말 (10-2)</h3></div>
+      <pre id="sp1coun_10" style="white-space:pre-wrap;margin:0;font:inherit">프로그램 실행 없이, 99.메모리/대가/풀결 자문/00 색인.md 에 질문 종류별로 먼저 열 파일을 표로 써 줘(상대경로, _원자료·_시험은 넣지 마). 그리고 04.대가 자문위원/CLAUDE.md 를 70줄 안으로 써 줘. 이 폴더 안 내용만으로 완결되게 쓰고 상위 지침을 따른다거나 [공통지침]을 붙인다는 말은 쓰지 마. 답하는 순서, 근거 규칙, 말투 예시 3개(숫자·업종 없이, 맺음말 문장 빼고), 자료에 없을 때 쓰는 문장, 위기 문장을 넣고, 파일을 읽으라고 쓸 때는 99.메모리/대가/풀결 자문 의 절대경로로 적어. 끝나면 두 파일의 줄 수를 알려 줘.</pre>
+      <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('sp1coun_10').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>11. 칠 말 (10-7)</h3></div>
+      <pre id="sp1coun_11" style="white-space:pre-wrap;margin:0;font:inherit">지침의 첫 질문 한 줄을 이렇게 넣어 줘: "대화 첫 질문이면 99.메모리/MEMORY.md, 풀결 회사 기억.md, 01.비서실장/풀결 회사 소개서.md 순서로 읽는다". 그리고 지침에서 _원자료나 _시험 폴더를 열라는 문장은 지워 줘(그 폴더는 읽기 금지야).</pre>
+      <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('sp1coun_11').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>12. 칠 말 (10-9)</h3></div>
+      <pre id="sp1coun_12" style="white-space:pre-wrap;margin:0;font:inherit">~/AI 비서실/04.대가 자문위원/CLAUDE.md 에 한 줄을 넣어 줘: 자문이 끝나면(이번 주 할 일을 줬거나 '정리해 줘') 그 대화를 ~/AI 비서실/99.메모리/대가/풀결 자문/자문 기록/&lt;고민 이름&gt;.md 로 저장한다. 노트 이름을 받아도 이 폴더에만 저장하고, 다른 폴더에는 쓰지 않는다. 순서는 고민 한 줄 → 쓴 원칙(원칙마다 출처 원칙 노트 링크) → 우리 회사에 적용한 답(대화와 회사 자료에 나온 숫자만) → 이번 주 할 일 하나. 그리고 ~/AI 비서실/04.대가 자문위원/.claude/settings.local.json 에 그 자문 기록 폴더 쓰기 허용을 넣어 줘.</pre>
+      <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('sp1coun_12').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>13. 칠 말 (10-11)</h3></div>
+      <pre id="sp1coun_13" style="white-space:pre-wrap;margin:0;font:inherit">지금 읽은 지침 파일 경로를 전부 적어</pre>
+      <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('sp1coun_13').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>14. 칠 말 (10-12)</h3></div>
+      <pre id="sp1coun_14" style="white-space:pre-wrap;margin:0;font:inherit">우리 세럼 값 올려도 될까?</pre>
+      <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('sp1coun_14').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>15. 칠 말 (12-3)</h3></div>
+      <pre id="sp1coun_15" style="white-space:pre-wrap;margin:0;font:inherit">04.대가 자문위원/CLAUDE.md 에 한 줄 넣어 줘: 대표님께 되묻는 질문은 한 번에 하나만 하고, 답 전체에서 물음표는 하나만 쓴다. 필요한 숫자가 여럿이면 가장 먼저 필요한 하나만 묻고 나머지는 답을 받은 뒤에 묻는다.</pre>
+      <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('sp1coun_15').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>16. 칠 말 (13-2)</h3></div>
+      <pre id="sp1coun_16" style="white-space:pre-wrap;margin:0;font:inherit">후기 영상 첫 3초엔 뭘 보여 줘야 해?</pre>
+      <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('sp1coun_16').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
+    </div>
+  </section>
+
 
   <section class="panel" role="tabpanel" id="prep" aria-labelledby="t-prep" hidden>
     <div class="panel-head"><h2>사전 준비물 목록</h2><p class="sub">이 강의 때문에 꼭 마련해야 하는 것만 모았어요.</p></div>
@@ -3124,7 +3212,7 @@ argument-hint: [업무 이름, 또는 다음 대화에서 할 일]
   var kst=new Date(Date.now()+9*3600*1000).toISOString().slice(0,10);
   function openDay(part){return part<=1?"2000-01-01":(part<=6?"2026-12-04":"2026-12-24");}
   [].slice.call(document.querySelectorAll('[role=tab]')).forEach(function(t){
-    var no=(t.querySelector(".no")||{}).textContent||"", m=no.match(/^(\d\d)-/);
+    var no=(t.querySelector(".no")||{}).textContent||"", m=no.match(/^(\d\d)-/)||(/^특별/.test(no)?[no,"99"]:null);   /* 특별편 = 최종 오픈(12/24)과 같이 */
     if(!m)return; var d=openDay(parseInt(m[1],10));
     if(kst>=d)return;
     if(staff){t.title="🔒 "+d+" 오픈 · 관리자 보기";t.style.opacity=".55";return;}
