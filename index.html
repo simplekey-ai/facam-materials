@@ -1363,11 +1363,14 @@ details[open] summary{margin-bottom:8px}
       <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('p9tg_8b').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
     </div>
   <div class="card">
-      <div class="card-head"><h3>조심할 세 가지</h3></div>
-      <pre id="p9tg_warn" style="white-space:pre-wrap;margin:0;font:inherit">텔레그램으로 비서실장을 쓸 때 조심할 세 가지
-1. 터미널 창을 닫으면 메시지가 안 와요. 비서실장을 켠 터미널 창은 계속 열어 둬요.
-2. 같은 봇을 여러 창에서 켜지 않아요. 나중에 켠 창이 먼저 켠 창을 끊어 버릴 수 있고, 섞여서 멈춰 버릴 수 있어요.
-3. 토큰이나 비밀번호 같은 보안에 신경 써야 하는 정보는 텔레그램으로 보내지 않아요.</pre>
+      <div class="card-head"><h3>조심할 두 가지</h3></div>
+      <pre id="p9tg_warn" style="white-space:pre-wrap;margin:0;font:inherit">텔레그램으로 비서실장을 쓸 때 조심할 두 가지
+1. 같은 봇을 여러 창에서 켜지 않아요. 나중에 켠 창이 먼저 켠 창을 끊어 버릴 수도 있고, 섞여서 멈춰 버릴 수 있어요.
+2. 토큰이나 비밀번호 같은 보안에 신경 써야 하는 정보는 텔레그램으로 보내지 않아요.</pre>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>비서실장을 켠 터미널 창은 계속 열어 둬요</h3></div>
+      <p class="sub" style="margin:8px 0">터미널 창이 계속 열려 있어야 텔레그램 메시지가 와요. 창을 닫으면 메시지가 안 와요.</p>
     </div>
     <div class="card">
       <div class="card-head"><h3>허락 버튼이 너무 자주 올 때: Shift+Tab으로 자동 모드</h3></div>
@@ -1453,7 +1456,7 @@ argument-hint: [업무 이름, 또는 다음 대화에서 할 일]
       <p class="hint">대괄호 [ ] 안만 내 것으로 바꿔요.</p>
       <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('p9budget_t').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
     </div>
-  <div class="card"><div class="card-head"><h3>모델 나누는 기준과 한도 막대</h3></div><div style="overflow-x:auto"><table style="border-collapse:collapse;width:100%;font-size:14.5px"><tr><th style="border:1px solid var(--line,#ccc);padding:6px 8px;vertical-align:top">일의 난이도</th><th style="border:1px solid var(--line,#ccc);padding:6px 8px;vertical-align:top">맡기는 모델</th><th style="border:1px solid var(--line,#ccc);padding:6px 8px;vertical-align:top">한마디</th></tr><tr><td style="border:1px solid var(--line,#ccc);padding:6px 8px;vertical-align:top">간단한 일</td><td style="border:1px solid var(--line,#ccc);padding:6px 8px;vertical-align:top">소넷</td><td style="border:1px solid var(--line,#ccc);padding:6px 8px;vertical-align:top">셋 중 가장 저렴해요</td></tr><tr><td style="border:1px solid var(--line,#ccc);padding:6px 8px;vertical-align:top">조금 복잡한 일</td><td style="border:1px solid var(--line,#ccc);padding:6px 8px;vertical-align:top">오퍼스</td><td style="border:1px solid var(--line,#ccc);padding:6px 8px;vertical-align:top"></td></tr><tr><td style="border:1px solid var(--line,#ccc);padding:6px 8px;vertical-align:top">어려운 일</td><td style="border:1px solid var(--line,#ccc);padding:6px 8px;vertical-align:top">페이블</td><td style="border:1px solid var(--line,#ccc);padding:6px 8px;vertical-align:top"></td></tr><tr><td style="border:1px solid var(--line,#ccc);padding:6px 8px;vertical-align:top">작업자(잠깐 불러 쓰는 일꾼)</td><td style="border:1px solid var(--line,#ccc);padding:6px 8px;vertical-align:top">소넷</td><td style="border:1px solid var(--line,#ccc);padding:6px 8px;vertical-align:top">작업자는 보통 소넷으로 해요</td></tr></table></div><p style="margin:10px 0 6px">한도 막대는 이번 주 한도(주간 한도) 막대 하나만 보면 돼요. 이 막대는 내가 안 보고 있을 때도 계속 올라가고, 끝까지 차면 비서실장도 비서도 초기화 시각까지 다 같이 멈춰요.</p><p style="margin:6px 0">비서실장이 일을 시작하기 전에 이번 주 사용량을 한 번 확인하고, 일에 따라 소넷이나 페이블로 나눠 맡겨요. 사용량을 많이 썼으면 검수 같은 일도 소넷으로 한 단계 낮춰요.</p></div><div class="card"><div class="card-head"><h3>기준 숫자 고치기 · 비서실장 창 입력 칸에 치고 보내기</h3></div><pre id="p9budget_fix" style="white-space:pre-wrap;margin:0;font:inherit">기준을 [5%]로 바꿔 줘</pre><p class="sub" style="margin:8px 0">지침 안의 기준 숫자는 비서실장에게 말로 바꿔 달라고 하면 돼요. 대괄호 [ ] 안은 내가 정할 숫자예요. 바꾼 뒤 「바뀐 지침 다시 읽어 줘」라고 하면 잘 바뀌었는지 볼 수 있어요.</p><div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('p9budget_fix').innerText);this.textContent='복사했어요'">그대로 복사</button></div></div>
+  <div class="card"><div class="card-head"><h3>모델 나누는 기준과 한도 막대</h3></div><div style="overflow-x:auto"><table style="border-collapse:collapse;width:100%;font-size:14.5px"><tr><th style="border:1px solid var(--line,#ccc);padding:6px 8px;vertical-align:top">일의 난이도</th><th style="border:1px solid var(--line,#ccc);padding:6px 8px;vertical-align:top">맡기는 모델</th><th style="border:1px solid var(--line,#ccc);padding:6px 8px;vertical-align:top">한마디</th></tr><tr><td style="border:1px solid var(--line,#ccc);padding:6px 8px;vertical-align:top">간단한 일</td><td style="border:1px solid var(--line,#ccc);padding:6px 8px;vertical-align:top">소넷</td><td style="border:1px solid var(--line,#ccc);padding:6px 8px;vertical-align:top">셋 중 가장 저렴해요</td></tr><tr><td style="border:1px solid var(--line,#ccc);padding:6px 8px;vertical-align:top">조금 복잡한 일</td><td style="border:1px solid var(--line,#ccc);padding:6px 8px;vertical-align:top">오퍼스</td><td style="border:1px solid var(--line,#ccc);padding:6px 8px;vertical-align:top"></td></tr><tr><td style="border:1px solid var(--line,#ccc);padding:6px 8px;vertical-align:top">어려운 일</td><td style="border:1px solid var(--line,#ccc);padding:6px 8px;vertical-align:top">페이블</td><td style="border:1px solid var(--line,#ccc);padding:6px 8px;vertical-align:top"></td></tr><tr><td style="border:1px solid var(--line,#ccc);padding:6px 8px;vertical-align:top">작업자(잠깐 불러 쓰는 일꾼)</td><td style="border:1px solid var(--line,#ccc);padding:6px 8px;vertical-align:top">소넷</td><td style="border:1px solid var(--line,#ccc);padding:6px 8px;vertical-align:top">작업자는 보통 소넷으로 해요</td></tr></table></div><p style="margin:10px 0 6px">한도 막대는 이번 주 한도(주간 한도) 막대 하나만 보면 돼요. 이 막대는 내가 안 보고 있을 때도 계속 올라가고, 끝까지 차면 비서실장도 비서도 초기화 시각까지 다 같이 멈춰요.</p><p style="margin:6px 0">비서실장이 일을 시작하기 전에 이번 주 사용량을 한 번 확인하고, 일에 따라 소넷이나 페이블로 나눠 맡겨요. 사용량을 많이 썼으면 검수 같은 일도 소넷으로 한 단계 낮춰요.</p></div><div class="card"><div class="card-head"><h3>기준 숫자 고치기 · 비서실장 창 입력 칸에 치고 보내기</h3></div><pre id="p9budget_fix" style="white-space:pre-wrap;margin:0;font:inherit">마지막 검수는 5%로 바꿔 줘</pre><p class="sub" style="margin:8px 0">지침 안의 기준 숫자는 비서실장에게 말로 바꿔 달라고 하면 돼요. 5%는 예시이고, 내가 정할 숫자로 바꿔요. 바꾼 뒤 「바뀐 지침 다시 읽어 줘」라고 하면 잘 바뀌었는지 볼 수 있어요.</p><div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('p9budget_fix').innerText);this.textContent='복사했어요'">그대로 복사</button></div></div>
   <div class="card"><div class="card-head"><h3>일 시키기 연습 · 비서실장 터미널 입력 칸에 입력하고 Enter</h3></div><pre id="p9budget_test" style="white-space:pre-wrap;margin:0;font:inherit">이 폴더 [파일 세 개]를 각각 작업자에게 나눠 요약시키고 검수까지 해서 합쳐 줘</pre><p class="sub" style="margin:8px 0">대괄호 [ ] 안은 요약할 파일 이름으로 바꿔요. 모델 얘기는 하지 않고 일만 시켜요. 비서실장이 먼저 이번 주 사용량을 확인하고, 파일마다 작업자를 하나씩 불러 요약시킨 뒤 검수해서 합쳐 줘요.</p><div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('p9budget_test').innerText);this.textContent='복사했어요'">그대로 복사</button></div></div>
   </section>
 
@@ -1568,6 +1571,7 @@ argument-hint: [업무 이름, 또는 다음 대화에서 할 일]
       <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('sp1coun_16').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
     </div>
   <div class="card"><div class="card-head"><h3>자문위원은 모은 자료로만 답해요</h3></div><p style="margin:6px 0">자문위원이 아무 말이나 지어내지 않게, 대가 노트와 우리 회사 기억만 읽게 막아 둬요. 자료에 없는 것, 배우지 않은 것을 물으면 지어내지 않고 「내가 배운 자료엔 없어」라고 말하게 해요.</p></div><div class="card"><div class="card-head"><h3>대가 콘텐츠를 쓸 때 지킬 것</h3></div><p style="margin:6px 0">1. 사업용으로 쓰지 않고, 내 공부용으로만 써요.</p><p style="margin:6px 0">2. 대가 본인인 것처럼 내세우지 않고, 참고 자문이라고만 밝혀요.</p><p style="margin:6px 0">3. 원문을 통째로 쓰지 않고, 내 말로 요약한 것만 써요.</p></div>
+  <div class="card"><div class="card-head"><h3>어떤 영역의 대가를 고를까</h3></div><p style="margin:6px 0">내가 판단에 어려움을 겪는 영역의 대가를 찾는 게 가장 효과적이에요. 그 자리에 맞는 사람을 찾듯이, 대가를 스카우트해 온다고 생각하세요.</p><p style="margin:6px 0">영역 예: 가격, 오퍼, 손님 모으는 법, 직원 관리, 시간 관리</p><p style="margin:6px 0">영역을 고르는 물음 두 가지</p><p style="margin:6px 0">1. 내 매출에 직접 영향을 미치나요?</p><p style="margin:6px 0">2. 혼자 정하기 어려운가요?</p></div><div class="card"><div class="card-head"><h3>대가를 고르는 조건 세 가지</h3></div><p style="margin:6px 0">엄청 유명한 사람보다 자료가 인터넷에 많은 사람을 골라요. 자문위원은 모은 자료로만 답하니까 자료의 양이 곧 실력이에요.</p><p style="margin:6px 0">1. 그 영역의 콘텐츠 양이 많아요. 유튜브, 엑스, 스레드, 인스타그램 등에 많으면 많을수록 좋아요.</p><p style="margin:6px 0">2. 상담형 영상이 있어요. 상담형 영상은 대표가 묻고 대가가 그 자리에서 바로 답해 주는 인터뷰 같은 영상이에요. 혼자 말하는 강의만 있으면 자문하는 말투가 안 나와요.</p><p style="margin:6px 0">3. 스레드나 엑스, 팟캐스트 등에서 활동한 흔적이 많아요. 많으면 많을수록 좋아요.</p></div>
   </section>
 
 
@@ -3115,6 +3119,10 @@ A에도 B·C처럼 「AI로 만든 연출 이미지예요」 표기를 넣어 �
       <pre id="p7meta_f3" style="white-space:pre-wrap;margin:0;font:inherit">좋아, 이대로 ⑥ 이 과정을 스킬로 저장해 줘. 이번에 겪은 함정도 넣어 줘.</pre>
       <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('p7meta_f3').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
     </div>
+      <div class="card"><div class="card-head"><h3>확인이 끝난 뒤 켜기</h3></div>
+      <p class="sub" style="margin:8px 0">미리보기 캡처나 표로 세팅을 확인한 다음, 문제가 없으면 켜는 것도 AI 비서가 해 줘요.</p>
+      <p class="hint">영상에서 말한 문장: 「체크하신 다음에 문제 없으시면 라이브 해, 이렇게 하면 켜 주는 것도 다 AI 비서가 해 줍니다」</p>
+    </div>
   </section>
 
   <section class="panel" role="tabpanel" id="p7metaready" aria-labelledby="t-p7metaready" hidden>
@@ -3526,6 +3534,21 @@ A에도 B·C처럼 「AI로 만든 연출 이미지예요」 표기를 넣어 �
       <pre id="p8hookmgr_1" style="white-space:pre-wrap;margin:0;font:inherit">켜진 훅 보여 줘</pre>
       <p class="sub" style="margin:8px 0">입력 칸에 /hooks를 치면 「/hooks 명령은 터미널의 Claude Code에서만 사용할 수 있습니다.」라는 안내가 떠요. 앱에서는 열리지 않는다는 뜻이에요. 대신 비서한테 이렇게 말하면 이 폴더에 켜진 훅을 알려 줘요.</p>
       <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('p8hookmgr_1').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
+    </div>
+      <div class="card">
+      <div class="card-head"><h3>막는 횟수 상한 정하기 · 영상에서 말한 내용</h3></div>
+      <p class="sub" style="margin:8px 0">끝내기 직전에 도는 훅은 숫자를 정해 줘야 해요. 아무것도 정하지 않으면 중간에 아무것도 못 하고 8번 연속으로 막혔을 때 클로드가 이 훅을 무시하고 그냥 답장을 해 버려요. 3번 정도 상한을 둬서 언제 멈춰야 하는지 알려 줘야 해요. 그렇지 않으면 계속 돌면서 토큰을 낭비할 수도 있어요.</p>
+      <p class="hint">막고도 안 풀리면 사람이 직접 확인할 수 있게 이렇게 떠요. 영상에서 말한 문장: 「견적서 검사기 ❌가 3번 고쳐도 남아 있어서 그냥 끝냈어요. 대표님이 직접 확인해 주세요」</p>
+    </div>
+      <div class="card">
+      <div class="card-head"><h3>훅 정리하기 · 영상에서 말한 내용</h3></div>
+      <p class="sub" style="margin:8px 0">훅을 여러 가지 쌓다 보면 불필요한 훅도 많이 생겨요. 클로드가 새 모델을 계속 내놓고 성능이 좋아질수록, 우리가 만든 시스템이 굳이 필요하지 않을 수도 있어요. 그래서 가끔은 초기화를 하거나 불필요한 것이 없는지 체크해서 없애 주는 작업이 필요해요.</p>
+      <ul style="margin:0;padding-left:20px;display:grid;gap:6px">
+        <li>남길 훅: 최대한 예외가 없는 규칙으로 잘 되어 있는지, 이상한 것은 없는지 계속 관리해요. 견적서처럼 검사기를 통과하기 전에는 끝내지 못하게 하는 스톱 훅은 남겨 둬요.</li>
+        <li>지울 훅: 「이럴 때는 말투를 이렇게 써」 같은 훅은 지워야 해요.</li>
+        <li>지우는 방법: 훅은 비서에게 지워 달라고 하면 돼요. 훅 관리하는 세션을 하나 계속 두고, 거기에 들어가서 훅 관리자처럼 세션을 쓰면 돼요. 「삭제해 줘」 이렇게 말해요.</li>
+        <li>내가 만든 훅 중에 지울 것이 없는지도 체크해 봐요.</li>
+      </ul>
     </div>
   </section>
 
