@@ -215,6 +215,7 @@ details[open] summary{margin-bottom:8px}
       <button role="tab" id="t-card" aria-controls="card"><span class="no">01-03-01</span>한 줄 카드</button>
       <button role="tab" id="t-check" aria-controls="check"><span class="no">01-03-02</span>지시 점검표</button>
       <button role="tab" id="t-sheet" aria-controls="sheet"><span class="no">01-03-02</span>파트 1 진단 한 장</button>
+      <button role="tab" id="t-p2setup" aria-controls="p2setup"><span class="no">02-01-01</span>클로드 앱 받기·처음 설정 체크</button>
       <button role="tab" id="t-p2model" aria-controls="p2model"><span class="no">02-01-03</span>TOP3 표에 모델 넣기</button>
       <button role="tab" id="t-p2guide" aria-controls="p2guide"><span class="no">02-01-04</span>Claude 지침·메모리 연습</button>
       <button role="tab" id="t-p2inq" aria-controls="p2inq"><span class="no">02-02-01</span>문의 관리 표 만들기 (노션·시트)</button>
@@ -373,6 +374,16 @@ details[open] summary{margin-bottom:8px}
       <pre id="p3jd_no" style="white-space:pre-wrap;margin:0;font:inherit">결앤숲이 세럼 100개 사면 단가를 깎아달라고 했어. 얼마나 깎아줄지 정해서 내일 아침 브리핑에 넣어줘.</pre>
       <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('p3jd_no').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
     </div>
+    <div class="card">
+      <div class="card-head"><h3>프로젝트 만들기 (03-01-01)</h3></div>
+      <ul style="margin:0;padding-left:20px;display:grid;gap:6px"><li>왼쪽 메뉴 「프로젝트」 → 오른쪽 위 「새 프로젝트」</li><li>이름: 「(내 회사 이름) 총괄 비서」, 목표 칸은 내가 알아볼 메모 한 줄</li><li>「프로젝트 생성」을 누르고, 지침 칸은 비워 둬요</li></ul>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>비서가 다르게 답했을 때 (03-01-02)</h3></div>
+      <p class="sub" style="margin:6px 0 10px">받은 한 줄을 지침 칸에 붙여 넣고 저장해요.</p>
+      <pre id="g14_jdfix" style="white-space:pre-wrap;margin:0;font:inherit">방금 고쳐 준 걸 지침에 넣을 한 줄로 써 줘</pre>
+      <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('g14_jdfix').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
+    </div>
   </section>
 
   <!-- ============ 03-02-01 회사 소개서 인터뷰 프롬프트 ============ -->
@@ -528,6 +539,11 @@ details[open] summary{margin-bottom:8px}
 3 비서는 지난 24시간 메일을 읽으니, 보낸 뒤 바로 브리핑을 시키면 돼요.</pre>
       <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('p3mo_mail').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
     </div>
+    <div class="card">
+      <div class="card-head"><h3>마음에 들면 확정하는 한마디</h3></div>
+      <pre id="g14_ok" style="white-space:pre-wrap;margin:0;font:inherit">좋아, 이걸로 확정</pre>
+      <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('g14_ok').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
+    </div>
   </section>
 
   <!-- ============ 04-01-01 일정 규칙 인터뷰 문장 ============ -->
@@ -563,6 +579,36 @@ details[open] summary{margin-bottom:8px}
         <a class="btn" href="files/04-01-01/풀결_일정규칙_인터뷰_샘플답.txt" download>일정 규칙 일곱 칸 샘플 답 받기</a>
       </div>
       <p class="sub">일정 파일은 구글 캘린더 설정 → 가져오기에서 올리면 한 주 일정 10개가 들어가요. 샘플 답은 비서가 질문할 때 한 칸씩 복사해 답해요.</p>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>시간 관리 영상</h3></div>
+      <p style="margin:0"><a href="https://www.youtube.com/watch?v=tlZD_lwt8Lg" target="_blank" rel="noopener">심플키 유튜브 시간 관리 영상</a></p>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>일정 규칙을 파일로 넣는 한마디</h3></div>
+      <pre id="g14_rule" style="white-space:pre-wrap;margin:0;font:inherit">이 정리본을 이 프로젝트 컨텍스트에 「일정 규칙」 파일로 넣어 줘.</pre>
+      <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('g14_rule').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>추천을 받은 뒤 넣는 한마디</h3></div>
+      <p class="sub" style="margin:6px 0 10px">승인 창이 뜨면 「한 번 허용」을 눌러요.</p>
+      <pre id="g14_first" style="white-space:pre-wrap;margin:0;font:inherit">1순위로 넣어 줘. 온라인 미팅이야.</pre>
+      <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('g14_first').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>미팅 잡기를 스킬로</h3></div>
+      <pre id="g14_sk1" style="white-space:pre-wrap;margin:0;font:inherit">이거 스킬로 만들어 줘. 이름은 미팅 잡기.</pre>
+      <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('g14_sk1').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>브리핑을 스킬로</h3></div>
+      <pre id="g14_sk2" style="white-space:pre-wrap;margin:0;font:inherit">이 꼴 그대로 스킬로 만들어 줘. 이름은 이번 주 일정 브리핑.</pre>
+      <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('g14_sk2').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>브리핑 예약</h3></div>
+      <pre id="g14_sch" style="white-space:pre-wrap;margin:0;font:inherit">이 스킬로 매주 월요일 아침 8시 30분에 이번 주 일정 브리핑이 오게 예약해 줘.</pre>
+      <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('g14_sch').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
     </div>
   </section>
 
@@ -627,6 +673,11 @@ details[open] summary{margin-bottom:8px}
       <div class="card-head"><h3>이 탭 재료</h3></div>
       <p class="sub" style="margin:6px 0 10px">지시서 「참고 자료」의 회사 소개서와 예전 장표 캡처예요. 장표는 꼴만 따르고 숫자는 쓰지 않아요.</p>
       <div class="btns"><a class="btn small" href="files/04-02-01/풀결_회사설명서.docx" download>풀결_회사설명서.docx</a> <a class="btn small" href="files/04-02-01/예전_장표_시장조사_1.png" download>예전_장표_시장조사_1.png</a> <a class="btn small" href="files/04-02-01/예전_장표_시장조사_2.png" download>예전_장표_시장조사_2.png</a> <a class="btn small" href="files/04-02-01/예전_장표_시장조사_3.png" download>예전_장표_시장조사_3.png</a> <a class="btn small" href="files/04-02-01/예전_장표_시장조사_4.png" download>예전_장표_시장조사_4.png</a></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>스킬로 저장하는 한마디</h3></div>
+      <pre id="g14_s0421" style="white-space:pre-wrap;margin:0;font:inherit">방금 한 시장 조사를 스킬로 저장해 줘</pre>
+      <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('g14_s0421').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
     </div>
   </section>
 
@@ -696,6 +747,11 @@ details[open] summary{margin-bottom:8px}
       <div class="card-head"><h3>이 탭 재료</h3></div>
       <p class="sub" style="margin:6px 0 10px">「앞에서 만든 시장조사 리포트」는 04-02-01에서 내가 만든 리포트를 써요. 내 리포트가 없으면 아래 연습용 시장조사 리포트(풀결 선크림 판)를 프로젝트에 올려 써요. 장표 캡처와 제품 사진도 아래에서 받아요.</p>
       <div class="btns"><a class="btn small" href="files/04-02-02/풀결_시장조사_리포트_선크림_연습용.md" download>풀결_시장조사_리포트_선크림_연습용.md</a> <a class="btn small" href="files/04-02-02/풀결_회사설명서.docx" download>풀결_회사설명서.docx</a> <a class="btn small" href="files/04-02-02/예전_경쟁사_장표_캡처.png" download>예전_경쟁사_장표_캡처.png</a> <a class="btn small" href="files/04-02-02/풀결_선크림_튜브.png" download>풀결_선크림_튜브.png</a> <a class="btn small" href="files/04-02-02/풀결_제품_3종세트.png" download>풀결_제품_3종세트.png</a></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>스킬로 저장하는 한마디</h3></div>
+      <pre id="g14_s0422" style="white-space:pre-wrap;margin:0;font:inherit">시장조사부터 경쟁사 분석까지 이 순서를 스킬로 저장해 줘</pre>
+      <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('g14_s0422').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
     </div>
   </section>
 
@@ -777,6 +833,11 @@ details[open] summary{margin-bottom:8px}
       <div class="btns"><a class="btn" href="https://docs.google.com/spreadsheets/d/1JHBSbPuJaHfSm7xdvKJM742wvUxJzE2Wb6lc4bvXxHg/copy">내 것으로 가져가기</a></div>
       <p class="sub" style="margin:10px 0 0">파란 사본 만들기를 누르면 내 드라이브에 생겨요</p>
     </div>
+    <div class="card">
+      <div class="card-head"><h3>스킬로 저장하는 한마디</h3></div>
+      <pre id="g14_s0431" style="white-space:pre-wrap;margin:0;font:inherit">방금 한 타깃 리서치를 스킬로 저장해 줘</pre>
+      <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('g14_s0431').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
+    </div>
   </section>
 
   <section class="panel" role="tabpanel" id="p4memo" aria-labelledby="t-p4memo" hidden>
@@ -845,6 +906,21 @@ details[open] summary{margin-bottom:8px}
       <p class="sub" style="margin:6px 0 10px">제안서에 넣을 풀결·결앤숲 연습용 가상 로고예요. 첨부 6장·제품 사진과 같이 올려요. 내 로고가 있으면 내 것을 써요.</p>
       <div class="btns"><a class="btn small" href="files/04-03-02/풀결_로고_연습용.png" download>풀결_로고_연습용.png</a> <a class="btn small" href="files/04-03-02/결앤숲_로고_연습용.png" download>결앤숲_로고_연습용.png</a></div>
     </div>
+    <div class="card">
+      <div class="card-head"><h3>질문 카드에 답하는 한마디</h3></div>
+      <pre id="g14_p1" style="white-space:pre-wrap;margin:0;font:inherit">추천대로 해 줘. 표지와 공급 조건 두 장 먼저</pre>
+      <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('g14_p1').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>두 장이 맞으면</h3></div>
+      <pre id="g14_p2" style="white-space:pre-wrap;margin:0;font:inherit">맞아, 나머지 네 장도 만들어 줘</pre>
+      <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('g14_p2').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>스킬로 저장하는 한마디</h3></div>
+      <pre id="g14_s0432" style="white-space:pre-wrap;margin:0;font:inherit">방금 한 제안서를 스킬로 저장해 줘</pre>
+      <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('g14_s0432').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
+    </div>
   </section>
 
   <!-- ============ 04-03-03 견적서 업무 지시서 예시 ============ -->
@@ -895,6 +971,11 @@ details[open] summary{margin-bottom:8px}
       <div class="card-head"><h3>이 탭 재료 · 지시서에 쓰는 나머지</h3></div>
       <p class="sub" style="margin:6px 0 10px">회사 소개서, 미팅 메모, 고객사 사업자등록증(가짜)을 프로젝트에 올려요. 견적서 양식·거래 조건은 「견적서 양식·거래 조건 견본」 탭, 미팅 메모 글은 「결앤숲 미팅 메모 견본」 탭에도 있어요.</p>
       <div class="btns"><a class="btn small" href="files/04-03-03/풀결_회사설명서.docx" download>풀결_회사설명서.docx</a> <a class="btn small" href="files/04-03-03/결앤숲_미팅메모_연습용.txt" download>결앤숲_미팅메모_연습용.txt</a> <a class="btn small" href="files/04-03-03/사업자등록증_결앤숲.png" download>사업자등록증_결앤숲.png</a> <a class="btn small" href="files/04-03-03/풀결_단가표.xlsx" download>풀결_단가표.xlsx</a></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>스킬로 저장하는 한마디</h3></div>
+      <pre id="g14_s0433" style="white-space:pre-wrap;margin:0;font:inherit">방금 한 견적서를 스킬로 저장해 줘</pre>
+      <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('g14_s0433').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
     </div>
   </section>
 
@@ -985,6 +1066,26 @@ details[open] summary{margin-bottom:8px}
       <p class="sub" style="margin:6px 0 10px">회의 기록은 지시서 아래에 이어 붙이는 연습용 가상 회의 전사예요. 첨부 다섯 건은 제안서·견적서·비건 인증서·전성분표·자극 테스트 결과(전부 연습용 값)예요. 문체 정본은 「우리 회사 메일 문체 정본 견본」 탭을 보고 먼저 만들어 프로젝트에 넣어요.</p>
       <div class="btns"><a class="btn small" href="files/04-03-04/결앤숲_회의기록_0929.txt" download>결앤숲_회의기록_0929.txt</a> <a class="btn small" href="files/04-03-04/풀결_회사설명서.docx" download>풀결_회사설명서.docx</a> <a class="btn small" href="files/04-03-04/풀결_보낸메일_예시_연습용.txt" download>풀결_보낸메일_예시_연습용.txt</a> <a class="btn small" href="files/04-03-04/풀결_결앤숲_입점제안서.pptx" download>풀결_결앤숲_입점제안서.pptx</a> <a class="btn small" href="files/04-03-04/풀결_결앤숲_견적서.xlsx" download>풀결_결앤숲_견적서.xlsx</a> <a class="btn small" href="files/04-03-04/풀결_비건인증서.png" download>풀결_비건인증서.png</a> <a class="btn small" href="files/04-03-04/풀결_전성분표.xlsx" download>풀결_전성분표.xlsx</a> <a class="btn small" href="files/04-03-04/풀결_자극테스트결과.pdf" download>풀결_자극테스트결과.pdf</a></div>
     </div>
+    <div class="card">
+      <div class="card-head"><h3>번호 질문이 오면</h3></div>
+      <pre id="g14_m1" style="white-space:pre-wrap;margin:0;font:inherit">받는 사람은 연습이니까 내 주소 【내 주소】 하나로 해 줘. 나머지는 추천대로. 메일은 프로젝트에 넣은 문체 정본대로 쓰고, 회의록과 메일 초안까지 만들고 멈춰</pre>
+      <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('g14_m1').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>회의록 날짜 고치기</h3></div>
+      <pre id="g14_m2" style="white-space:pre-wrap;margin:0;font:inherit">액션 플랜에서 녹음에 날짜가 글자로 없는 칸은 계산한 날짜까지 전부 미정으로 고쳐 줘</pre>
+      <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('g14_m2').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>첨부 이름 적고 임시보관함에 저장</h3></div>
+      <pre id="g14_m3" style="white-space:pre-wrap;margin:0;font:inherit">이 다섯 개 파일 이름을 메일 끝에 「붙일 파일 다섯」으로 적어서 지메일 임시보관함에 저장하고, 메일 화면을 캡처로 보여 줘. 파일은 붙이지 말고 이름만 적어 줘. 파일은 내가 지메일에서 붙일게</pre>
+      <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('g14_m3').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>확인 필요 칸 채우기</h3></div>
+      <pre id="g14_m4" style="white-space:pre-wrap;margin:0;font:inherit">짚어 준 확인 필요 칸만 채워 줘. 제안 날짜는 10월 2일(금)로 넣어 줘. 나머지는 건드리지 말고, 임시보관함에 새로 저장해 줘</pre>
+      <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('g14_m4').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
+    </div>
   </section>
 
   <!-- ============ 04-03-03 견적서 양식·거래 조건 견본 ============ -->
@@ -1062,6 +1163,10 @@ details[open] summary{margin-bottom:8px}
 4. 다 되면 저장소 주소와 비공개로 올라갔는지 알려 줘.
 5. 답은 한국어로만 써 줘.</pre>
       <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('p5git_t').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>깃허브 가입</h3></div>
+      <p style="margin:0"><a href="https://github.com" target="_blank" rel="noopener">github.com</a></p><p class="hint">여기서는 가입만 해 두고, 저장·올리기는 05-02-03에서 같이 해요.</p>
     </div>
   </section>
 
@@ -1585,6 +1690,14 @@ argument-hint: [업무 이름, 또는 다음 대화에서 할 일]
       </ul>
       <p class="hint">24시간 켜 둘 컴퓨터는 파트 9에서 비서를 밤새 돌리고 싶은 분만 챙기시면 돼요.</p>
     </div>
+    <div class="card">
+      <div class="card-head"><h3>세 칸으로 보면 (영상 순서)</h3></div>
+      <ul style="margin:0;padding-left:20px;display:grid;gap:6px"><li><b>지금 확인할 것</b>: 내 컴퓨터 메모리(16GB 이상)와 운영체제 버전(맥은 macOS 13 이상)</li><li><b>파트 2에서 같이 만들 것</b>: 클로드 유료 요금제(Max 5배), 구글 계정·노션 계정 연결(노션은 무료 요금제로 계정만), 앱 2개(컴퓨터에 클로드 데스크톱 앱, 휴대폰에 클로드 앱)</li><li><b>필요할 때 챙길 것</b>: 회의 녹음 도구, 한글 파일 여는 프로그램, 옵시디언, 깃허브 계정, 텔레그램(파트 9). 세금계산서·메타 광고 같은 실습은 계정이 없어도 보면서 따라 할 수 있어요</li></ul>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>내 컴퓨터 메모리·버전 확인법 (영상 끄기 전에 해 보세요)</h3></div>
+      <ul style="margin:0;padding-left:20px;display:grid;gap:6px"><li>맥: 화면 왼쪽 위 사과 모양 → 「이 Mac에 관하여」 → 메모리 숫자와 macOS 버전이 나와요(13 이상이면 돼요)</li><li>윈도우: 시작 버튼을 마우스 오른쪽 클릭 → 설정 → 시스템 → 정보 → 「설치된 RAM」(컴퓨터마다 메뉴 이름이 조금 다를 수 있어요)</li></ul>
+    </div>
   </section>
 
   <!-- ============ 진단 ============ -->
@@ -1802,6 +1915,26 @@ argument-hint: [업무 이름, 또는 다음 대화에서 할 일]
       <pre id="p6guide_q" style="white-space:pre-wrap;margin:0;font:inherit">운영 비서 지침을 쓰려고 해. 이 비서 이름은 운영 비서야. 역할, 맡을 일, 일하는 규칙, 하지 말 것, 이 네 칸을 채울 수 있게 나한테 하나씩 질문해 줘. 질문마다 추천 답도 같이 주고, 공통 지침에 이미 있는 건 다시 묻지 마. 맡을 일은 범위만 묻고, 일하는 규칙과 하지 말 것은 어느 일에나 통하는 것만 물어봐 줘. 다 채우면 「너는 …」처럼 너한테 말하는 말투로 운영 비서 지침에 넣어 줘.</pre>
       <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('p6guide_q').innerText);this.textContent='복사했어요'">지시서 복사</button></div>
     </div>
+    <div class="card">
+      <div class="card-head"><h3>카드 답 ① 역할</h3></div>
+      <pre id="g14_g1" style="white-space:pre-wrap;margin:0;font:inherit">역할: 너는 풀결의 운영 비서야. 주문·문의·돈·계약처럼 회사가 돌아가게 하는 뒷일의 초안과 정리를 맡을 거야. 그래야 내가 확인과 마지막 결정만 하면 돼.</pre>
+      <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('g14_g1').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>카드 답 ② 맡을 일</h3></div>
+      <pre id="g14_g2" style="white-space:pre-wrap;margin:0;font:inherit">맡을 일: 발주서, 문의 정리와 답장 초안, 세금계산서 칸 채우기, 매출·비용 정리, 계약서 초안과 검토를 맡아. 무슨 일을 할지는 그때그때 말해 줄게. 일정·메일·조사·보고서 같은 대표 일은 비서실장 몫이야. 이 범위 밖의 일은 하기 전에 나한테 먼저 물어봐.</pre>
+      <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('g14_g2').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>카드 답 ③ 일하는 규칙</h3></div>
+      <pre id="g14_g3" style="white-space:pre-wrap;margin:0;font:inherit">일하는 규칙: 가격·날짜·운송장 번호·쿠폰 조건은 내가 준 자료에 있는 값만 써. 없으면 [확인 필요: …]로 비워 둬. 그래야 틀린 약속이 고객에게 안 나가. 그리고 결과를 줄 때 내가 정할 게 있으면 맨 앞에 「판단할 점:」 한 줄로 따로 표시해 줘. 그래야 내가 바로 판단할 수 있어.</pre>
+      <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('g14_g3').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>카드 답 ④ 하지 말 것</h3></div>
+      <pre id="g14_g4" style="white-space:pre-wrap;margin:0;font:inherit">하지 말 것: 보내기·발행·서명처럼 밖으로 나가거나 되돌릴 수 없는 마지막 버튼은 누르지 마. 준비까지만 하고 나한테 넘겨. 은행 비밀번호·OTP·공동인증서·카드번호는 받지도 적지도 마. 필요한 자리는 비워 두고 나한테 넘겨.</pre>
+      <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('g14_g4').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
+    </div>
   </section>
 
   <!-- ============ 06-01-01 응대 기준표 ============ -->
@@ -1855,6 +1988,21 @@ argument-hint: [업무 이름, 또는 다음 대화에서 할 일]
       <div class="card-head"><h3>응대 기준표 묻게 하는 글 (운영 비서 지침을 만든 같은 대화에 쳐요)</h3></div>
       <pre id="p6cs_ask" style="white-space:pre-wrap;margin:0;font:inherit">응대 기준표를 만들려고 한다. 답하는 말, 대표에게 넘길 거, 쓰면 안 되는 말 이 세 칸을 채울 수 있게 나한테 하나씩 질문해줘</pre>
       <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('p6cs_ask').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>카드 답 ① 답하는 말</h3></div>
+      <pre id="g14_c1" style="white-space:pre-wrap;margin:0;font:inherit">답하는 말: 첫머리는 「고객님, 안녕하세요. 풀결이에요.」로 시작해. 불만이나 배송 지연은 먼저 사과하고, 왜 늦는지와 언제 받으시는지를 한 번에 말해. 후기에는 감사 인사로 시작해. 건강 관련 문의는 전성분을 안내하고 담당 선생님과 먼저 상의해 보시길 권해.</pre>
+      <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('g14_c1').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>카드 답 ② 대표에게 넘길 것</h3></div>
+      <pre id="g14_c2" style="white-space:pre-wrap;margin:0;font:inherit">대표에게 넘길 것: 환불, 교환 예외, 가격·할인 협상 같은 돈 문의. 거래처·입점 조건, 서류 제출, 협찬·광고 제안 같은 계약과 외부 약속. 사용 뒤 붉어짐·트러블 같은 피부 반응. 이 기준표에 없는 서비스. 이런 건 답장을 정하지 말고 판단할 점과 추천만 붙여서 나한테 넘겨.</pre>
+      <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('g14_c2').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>카드 답 ③ 쓰면 안 되는 말</h3></div>
+      <pre id="g14_c3" style="white-space:pre-wrap;margin:0;font:inherit">쓰면 안 되는 말: 진정, 저자극, 민감 피부 안심, 치료처럼 효과를 단정하는 말. 내가 준 자료에 없는 가격·날짜·운송장 번호.</pre>
+      <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('g14_c3').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
     </div>
   </section>
 
@@ -2014,6 +2162,20 @@ argument-hint: [업무 이름, 또는 다음 대화에서 할 일]
       <div class="card-head"><h3>이 탭 재료</h3></div>
       <p class="sub" style="margin:6px 0 10px">표준 계약서(공정거래위원회 공개 양식), 청림코스메틱 메일, 풀결 회사 정보 한 장이에요. 전부 연습용 가상 회사·가상 번호예요.</p>
       <div class="btns"><a class="btn small" href="files/06-04-01/표준비밀유지계약서(22.02.18).docx" download>표준비밀유지계약서(22.02.18).docx</a> <a class="btn small" href="files/06-04-01/청림코스메틱_메일.txt" download>청림코스메틱_메일.txt</a> <a class="btn small" href="files/06-04-01/풀결_회사정보.txt" download>풀결_회사정보.txt</a></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>공정위 표준비밀유지계약서 받는 곳</h3></div>
+      <p style="margin:0"><a href="https://www.ftc.go.kr/www/selectBbsNttView.do?key=207&bordCd=206&nttSn=11431" target="_blank" rel="noopener">공정거래위원회 · 표준비밀유지계약서 게시글</a></p><p class="hint">게시글 첨부파일에서 워드(docx)나 한글(hwp)로 받아요.</p>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>조건 바꾸기 예</h3></div>
+      <pre id="g14_n1" style="white-space:pre-wrap;margin:0;font:inherit">기간 6개월로, 반환일도 맞춰</pre>
+      <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('g14_n1').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>스킬로 저장하는 한마디</h3></div>
+      <pre id="g14_n2" style="white-space:pre-wrap;margin:0;font:inherit">이 순서를 &#x27;비밀유지계약서 초안&#x27; 스킬로 저장해 줘</pre>
+      <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('g14_n2').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
     </div>
   </section>
   <section class="panel" role="tabpanel" id="p6contract" aria-labelledby="t-p6contract" hidden>
@@ -2322,6 +2484,10 @@ argument-hint: [업무 이름, 또는 다음 대화에서 할 일]
       <pre id="p6taxorder_y" style="white-space:pre-wrap;margin:0;font:inherit">이 순서를 &#x27;매월 세금계산서 발행&#x27; 스킬로 저장하고, 매달 1일 아침 9시에 돌게 예약해 줘</pre>
       <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('p6taxorder_y').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
     </div>
+    <div class="card">
+      <div class="card-head"><h3>팝빌 가입·연동신청 순서 (06-03-01)</h3></div>
+      <p style="margin:0"><a href="https://www.popbill.com" target="_blank" rel="noopener">팝빌 가입</a> · <a href="https://developers.popbill.com" target="_blank" rel="noopener">팝빌 개발자센터</a></p><ul style="margin:0;padding-left:20px;display:grid;gap:6px"><li>팝빌 개발자센터에서 「연동신청」을 눌러요</li><li>API 상품에서 전자세금계산서와 사업자등록상태조회를 같이 골라요</li><li>회사정보·담당자, 테스트 환경 계정 아이디·비밀번호를 적고 「신청하기」</li></ul>
+    </div>
   </section>
 
   <section class="panel" role="tabpanel" id="p6salescols" aria-labelledby="t-p6salescols" hidden>
@@ -2388,6 +2554,25 @@ argument-hint: [업무 이름, 또는 다음 대화에서 할 일]
       <div class="card-head"><h3>예약 한마디</h3></div>
       <pre id="p6salesorder_y" style="white-space:pre-wrap;margin:0;font:inherit">이 순서를 &#x27;채널 매출 정리&#x27; 스킬로 저장하고, 매달 1일 아침 9시에 돌게 예약해 줘</pre>
       <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('p6salesorder_y').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
+    </div>
+  </section>
+<section class="panel" role="tabpanel" id="p2setup" aria-labelledby="t-p2setup" hidden>
+    <div class="panel-head"><h2>클로드 앱 받기·처음 설정 체크</h2><p class="sub">파트 2 앞 클립에서 같이 한 것을 한 장에 모았어요. 위에서부터 하나씩 해 보세요.</p></div>
+    <div class="card">
+      <div class="card-head"><h3>1. 앱 받기 (02-01-01)</h3></div>
+      <p style="margin:0"><a href="https://claude.ai/download" target="_blank" rel="noopener">claude.ai/download</a></p><p class="hint">데스크톱 칸에서 맥은 macOS, 윈도우는 Windows 줄의 다운로드를 눌러요. 휴대폰 앱은 같은 페이지 모바일 칸의 QR로 받아요.</p>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>2. 처음 설정 두 가지 (02-01-01)</h3></div>
+      <ul style="margin:0;padding-left:20px;display:grid;gap:6px"><li>왼쪽 아래 내 이름 → 설정 → 개인정보보호 → 「Help improve our AI models」 스위치 끄기</li><li>설정 → 기능 → 「코드 실행 및 파일 생성」 아래 「클라우드에서 코드 실행」이 켜져 있는지 보기(꺼져 있으면 켜기)</li></ul>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>3. 요금·결제 (02-01-02)</h3></div>
+      <ul style="margin:0;padding-left:20px;display:grid;gap:6px"><li>설정 → 사용량 → 「사용 크레딧」은 꺼 둬요</li><li>결제는 아이폰 앱 말고 컴퓨터 인터넷 창에서 해요(앱 결제는 가격이 다를 수 있어요)</li></ul>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>4. 메모리 켜기 (02-01-04)</h3></div>
+      <ul style="margin:0;padding-left:20px;display:grid;gap:6px"><li>설정 → 메모리 → 「채팅 검색 및 참조」 켜기</li><li>같은 화면 「채팅에서 메모리 생성」 켜기</li></ul>
     </div>
   </section>
 <section class="panel" role="tabpanel" id="p2model" aria-labelledby="t-p2model" hidden>
@@ -3790,6 +3975,21 @@ A에도 B·C처럼 「AI로 만든 연출 이미지예요」 표기를 넣어 �
       <pre id="p2g_mem2" style="white-space:pre-wrap;margin:0;font:inherit">이번 분기부터 주간보고는 금요일 오전까지 올리기로 했어. 이거 메모리에 저장해줘</pre>
       <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('p2g_mem2').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
     </div>
+    <div class="card">
+      <div class="card-head"><h3>완성 예시 지침 · 반려동물 용품 쇼핑몰 대표 (영상에서 붙인 열 줄)</h3></div>
+      <p class="sub" style="margin:6px 0 10px">지어낸 예시예요. 내 일에 맞게 줄마다 바꿔 쓰세요.</p>
+      <pre id="g14_pet" style="white-space:pre-wrap;margin:0;font:inherit">나는 반려동물 용품 쇼핑몰 대표야. 직원은 세 명이야.
+우리 회사는 강아지 간식이랑 산책 용품을 자사몰에서 팔고, 고객은 강아지 키우는 1~2인 가구가 많아.
+맡길 일은 세 가지야.
+1. 고객 문의 답장 초안. 고객이 폰 카톡으로 읽으니까 세 문장 안으로 써 줘.
+2. 주간 매출 정리. 지난주와 비교해서 늘고 준 곳부터 알려 줘.
+3. 새 상품 소개 글 초안. 초안만 쓰고, 올리는 건 내가 정해.
+나한테 주는 답은 맨 위에 결론 한 줄, 이유는 두 가지까지 써 줘.
+고객께 보낼 글은 &quot;고객님&quot;으로 시작하고 ~요 체로 써 줘.
+숫자는 내가 준 자료인지 네 추정인지 구분하고, 모르는 건 지어내지 말고 물어봐.
+내가 &#x27;파란 깃발&#x27;이라고 하면 오늘 안에 답해야 하는 문의야. 그럴 땐 초안 맨 위에 「오늘 답장」이라고 적어 줘.</pre>
+      <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('g14_pet').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
+    </div>
   </section>
 
   <section class="panel" role="tabpanel" id="p2inq" aria-labelledby="t-p2inq" hidden>
@@ -3974,6 +4174,10 @@ A에도 B·C처럼 「AI로 만든 연출 이미지예요」 표기를 넣어 �
       <pre id="p3sched_six" style="white-space:pre-wrap;margin:0;font:inherit">6. 이 예약은 내가 없는 시간에 혼자 돌아서 중간에 나한테 물어볼 수가 없어. 못 읽은 메일이 있으면 건너뛰고, 몇 통인지 적어 줘.</pre>
       <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('p3sched_six').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
     </div>
+    <div class="card">
+      <div class="card-head"><h3>예약 창에서 확인할 것 (03-03-03)</h3></div>
+      <ul style="margin:0;padding-left:20px;display:grid;gap:6px"><li>이름: 목록에서 알아볼 수 있는지</li><li>일정: 주기와 시각이 내가 말한 그대로인지 소리 내서 읽기</li><li>지침: 맨 앞에 스킬을 불러오라고 적혀 있는지, 읽고 요약하는 데까지만 있는지</li><li>권한 모드: 「자동」 그대로</li><li>저장 뒤 편집 창: 시각 바로잡기, 지침 끝에 「못 읽은 메일 몇 통」 줄 붙이기</li><li>고급 설정: 일반 탭 「이 컴퓨터 필요」 꺼짐, 알림 탭 완료 알림 켜기</li></ul>
+    </div>
   </section>
 <!-- 새 탭 section 없음 -->
 <section class="panel" role="tabpanel" id="p5c0102" aria-labelledby="t-p5c0102" hidden>
@@ -4103,6 +4307,12 @@ A에도 B·C처럼 「AI로 만든 연출 이미지예요」 표기를 넣어 �
       <pre id="p5c0202_2" style="white-space:pre-wrap;margin:0;font:inherit">플레이라이트 도구로 쿠팡에서 선크림 상품 3개 이름 가격 찾아줘</pre>
       <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('p5c0202_2').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
     </div>
+    <div class="card">
+      <div class="card-head"><h3>연결된 커넥터 확인 (05-02-02)</h3></div>
+      <p class="sub" style="margin:6px 0 10px">앱에서 연결한 커넥터가 그대로 보이면 새로 연결하지 않아도 돼요.</p>
+      <pre id="g14_mcp" style="white-space:pre-wrap;margin:0;font:inherit">/mcp</pre>
+      <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('g14_mcp').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
+    </div>
   </section>
 
   <section class="panel" role="tabpanel" id="p5c0203" aria-labelledby="t-p5c0203" hidden>
@@ -4124,7 +4334,7 @@ A에도 B·C처럼 「AI로 만든 연출 이미지예요」 표기를 넣어 �
     </div>
     <div class="card">
       <div class="card-head"><h3>3. 지운 줄 되살리기</h3></div>
-      <pre id="p5c0203_3" style="white-space:pre-wrap;margin:0;font:inherit">방금 지은 줄을 되살려줘</pre>
+      <pre id="p5c0203_3" style="white-space:pre-wrap;margin:0;font:inherit">방금 지운 줄을 되살려줘</pre>
       <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('p5c0203_3').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
     </div>
     <div class="card">
@@ -4175,6 +4385,15 @@ A에도 B·C처럼 「AI로 만든 연출 이미지예요」 표기를 넣어 �
 권한: 자동
 모델: 소넷</pre>
       <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('p5c0302_5').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>옵시디언 받기·그래프 보기 (05-03-01)</h3></div>
+      <p style="margin:0"><a href="https://obsidian.md" target="_blank" rel="noopener">obsidian.md</a></p><p class="hint">⌘P(윈도우는 Ctrl+P)를 누르고 「그래프」를 치면 「그래프 뷰: 그래프 뷰 열기」가 나와요.</p>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>새 대화에서 기억 물어보기</h3></div>
+      <pre id="g14_ask" style="white-space:pre-wrap;margin:0;font:inherit">풀결 신제품 샘플은 언제 나와?</pre>
+      <div class="btns"><button class="btn small" type="button" onclick="navigator.clipboard.writeText(document.getElementById('g14_ask').innerText);this.textContent='복사했어요'">그대로 복사</button></div>
     </div>
   </section>
 
